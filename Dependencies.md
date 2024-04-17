@@ -1,0 +1,26 @@
+# Libtins
+
+## Shared
+
+### Arch / Aur
+
+```sh
+yay -S libtins
+```
+
+### Debian
+
+```sh
+```
+
+## Static
+
+```sh
+wget https://github.com/mfontanini/libtins/archive/refs/tags/v4.5.tar.gz
+tar xf v4.5.tar.gz
+cd libtins-4.5
+
+mkdir build && cd build
+cmake -D CMAKE_INSTALL_PREFIX=/usr -D LIBTINS_ENABLE_CXX11=yes -D LIBTINS_BUILD_SHARED=0 ../
+```
+
