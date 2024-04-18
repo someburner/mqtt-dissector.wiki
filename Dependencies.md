@@ -1,6 +1,6 @@
 # Libtins
 
-## Shared
+## Shared / General
 
 ### Arch / Aur
 
@@ -11,6 +11,7 @@ yay -S libtins
 ### Debian
 
 ```sh
+apt-get install libpcap-dev libssl-dev cmake
 ```
 
 ## Static
