@@ -11,7 +11,7 @@ yay -S libtins
 ### Debian
 
 ```sh
-apt-get install libpcap-dev libssl-dev cmake
+apt-get install libpcap-dev libssl-dev cmake libboost-dev
 ```
 
 ## Static
