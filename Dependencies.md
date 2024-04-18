@@ -11,7 +11,7 @@ yay -S libtins
 ### Debian
 
 ```sh
-apt-get install libpcap-dev libssl-dev cmake libboost-dev
+sudo apt-get install libpcap-dev libssl-dev cmake libboost-dev
 ```
 
 ## Static
@@ -23,5 +23,9 @@ cd libtins-4.5
 
 mkdir build && cd build
 cmake -D CMAKE_INSTALL_PREFIX=/usr -D LIBTINS_ENABLE_CXX11=yes -D LIBTINS_BUILD_SHARED=0 ../
+make
+
+sudo make install
+sudo ldconfig
 ```
 
